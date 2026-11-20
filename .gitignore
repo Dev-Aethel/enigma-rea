@@ -62,7 +62,6 @@ sim_enigma
 # Node, Vercel & environment secrets
 node_modules/
 .vercel/
-.env
 .env*.local
 
 # OS & editor files
@@ -75,3 +74,4 @@ Thumbs.db
 # Keep GitHub Actions WASM build artifacts tracked for Vercel
 !public/enigma.js
 !public/enigma.wasm
+config.bat
